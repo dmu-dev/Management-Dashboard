@@ -1,0 +1,16 @@
+body {
+  /* background: #ffffff; */
+  color: #000000;
+  transition: background 0.3s, color 0.3s;
+  min-height: 100vh;
+}
+
+html.dark body {
+  background: #141414;
+  color: #f0f0f0;
+}
+
+#root {
+  background: inherit;
+  min-height: 100vh;
+}
